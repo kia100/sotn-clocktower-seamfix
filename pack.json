@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "texture-fix-for-prologue",
+  "name": "Texture Fix for Prologue",
+  "version": "0.1",
+  "author": "kia100",
+  "description": "Fixes texture seams in the prologue\u0027s clocktower",
+  "priority": 0,
+  "textures": [
+    {
+      "index": "68b14dc023c5e47d",
+      "file": "textures/68b14dc023c5e47d.png",
+      "filter": "nearest",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "a069c882b838547e",
+      "file": "textures/a069c882b838547e.png",
+      "filter": "nearest",
+      "expand": [
+        "right",
+        "top",
+        "bottom"
+      ]
+    }
+  ]
+}
